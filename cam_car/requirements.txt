@@ -1,0 +1,10 @@
+# requirements.txt — Raspberry Pi 4 edge server
+# pip install -r requirements.txt --break-system-packages
+
+opencv-contrib-python-headless>=4.9.0
+numpy>=1.26.0
+flask>=3.0.0
+
+# Optional transports — install only the one you need:
+websocket-client>=1.7.0   # for COMM_PROTOCOL = "websocket"
+paho-mqtt>=2.0.0           # for COMM_PROTOCOL = "mqtt"
